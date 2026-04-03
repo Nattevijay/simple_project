@@ -1,0 +1,15 @@
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.deps.json
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\bin\Debug\net10.0\ECommerce.Domain.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\bin\Debug\net10.0\ECommerce.Domain.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.csproj.AssemblyReference.cache
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.AssemblyInfoInputs.cache
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.AssemblyInfo.cs
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.csproj.CoreCompileInputs.cache
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerc.670E0CBE.Up2Date
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\refint\ECommerce.Application.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Application\obj\Debug\net10.0\ref\ECommerce.Application.dll

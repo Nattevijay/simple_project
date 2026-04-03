@@ -1,0 +1,17 @@
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Persistence.deps.json
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Persistence.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Persistence.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Application.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Domain.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Application.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\bin\Debug\net10.0\ECommerce.Domain.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.csproj.AssemblyReference.cache
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.AssemblyInfoInputs.cache
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.AssemblyInfo.cs
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.csproj.CoreCompileInputs.cache
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerc.8296B1A3.Up2Date
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\refint\ECommerce.Persistence.dll
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ECommerce.Persistence.pdb
+D:\dotnet_workspace\EcommerceApp\ECommerce.Persistence\obj\Debug\net10.0\ref\ECommerce.Persistence.dll
